@@ -14,6 +14,7 @@ const app = express();
 const corsOptions = {
   origin: [
     'http://localhost:3000',
+    "https://foodapp-tau-eight.vercel.app",
     'https://foodapp-1-r32f.onrender.com'
   ],
   credentials: true,
